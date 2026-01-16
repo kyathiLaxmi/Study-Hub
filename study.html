@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SS Study Planner</title>
+
+  <!-- PDF.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+
+  <link rel="stylesheet" href="study.css">
+</head>
+<body>
+
+<!-- Header -->
+<div class="header" onclick="goHome()">
+  <h1>⬅ DASHBOARD</h1>
+</div>
+
+<!-- Main Container -->
+<div class="container">
+
+  <!-- Left Study Card -->
+  <div class="side-card" onclick="openPlanner()">
+    <div class="circle">S</div>
+    <p>STUDY<br>PLANNER</p>
+  </div>
+
+  <!-- Center Controls -->
+  <div class="buttons">
+    <input id="taskName" placeholder="Task Name">
+
+    <div class="time">
+      <input id="hh" type="number" placeholder="Hours">
+      <input id="mm" type="number" placeholder="Minutes">
+      <input id="ss" type="number" placeholder="Seconds">
+    </div>
+
+    <input type="file" id="taskFile" accept="application/pdf">
+
+    <button onclick="addTask()">Add Task</button>
+    <button onclick="goDashboard()">⬅ Back</button>
+
+    <div id="taskList"></div>
+  </div>
+
+  <!-- Right Image -->
+  <div class="image-box">
+    <img src="https://cdn-icons-png.flaticon.com/512/4149/4149678.png" alt="Study Planner Image">
+  </div>
+
+</div>
+
+<!-- PDF Reader -->
+<div id="reader">
+  <h3>📖 Reading Mode</h3>
+
+  <div class="reader-controls">
+    <button onclick="prevPage()">⬅</button>
+    <button onclick="zoomOut()">➖</button>
+    <button onclick="resetZoom()">🔄</button>
+    <button onclick="zoomIn()">➕</button>
+    <button onclick="nextPage()">➡</button>
+  </div>
+
+  <p id="pageInfo"></p>
+  <canvas id="pdfCanvas"></canvas>
+</div>
+
+<script src="study.js"></script>
+</body>
+</html>

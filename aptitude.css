@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: #fde1c7;
+}
+
+/* Header */
+.header {
+  background: #f8d7bd;
+  padding: 15px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.header h2 {
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+/* Main Layout */
+.main {
+  background: #fff7f4;
+  margin: 20px;
+  border-radius: 0 0 80px 80px;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Left Card */
+.left-card {
+  background: linear-gradient(#ffd7b5, #ffb37b);
+  width: 140px;
+  height: 200px;
+  border-radius: 10px;
+  text-align: center;
+  padding-top: 30px;
+}
+
+.circle {
+  background: white;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  margin: auto;
+  font-size: 36px;
+  font-weight: bold;
+  line-height: 70px;
+}
+
+.left-card p {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+/* Center Buttons */
+.center-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.center-buttons button {
+  background: #cc6b1e;
+  color: black;
+  border: none;
+  padding: 15px 50px;
+  border-radius: 40px;
+  font-size: 18px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.center-buttons button:hover {
+  background: #b85d18;
+}
+
+/* Right Image */
+.right-image img {
+  width: 260px;
+}

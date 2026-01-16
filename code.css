@@ -1,0 +1,142 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffe1c7;
+}
+
+/* Header */
+.header {
+    background-color: #ffe1c7;
+    border: 3px solid #000000;
+    text-align: center;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.header h1 {
+    margin: 0;
+    font-style: italic;
+}
+
+/* Main container */
+.container {
+    background-color: #fff7f3;
+    margin: 20px;
+    border-radius: 0 0 80px 80px;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Left card */
+.side-card {
+    background: linear-gradient(#ffd2a6, #ffb366);
+    width: 120px;
+    height: 180px;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.circle {
+    width: 60px;
+    height: 60px;
+    background: white;
+    border-radius: 50%;
+    margin: auto;
+    font-size: 32px;
+    font-weight: bold;
+    line-height: 60px;
+}
+
+.side-card p {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.buttons button {
+    width: 260px;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background-color: #d97628;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.buttons button:hover {
+    background-color: #bf651f;
+}
+
+/* Image */
+.image-box img {
+    width: 250px;
+}
+/* ========================= */
+/* Mobile Responsive Design */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+    .container {
+        flex-direction: column;
+        padding: 20px;
+        gap: 30px;
+        border-radius: 0 0 40px 40px;
+    }
+
+    /* Left coding card */
+    .side-card {
+        width: 100px;
+        height: 150px;
+    }
+
+    .circle {
+        width: 50px;
+        height: 50px;
+        font-size: 26px;
+        line-height: 50px;
+    }
+
+    /* Buttons */
+    .buttons {
+        width: 100%;
+        align-items: center;
+    }
+
+    .buttons button {
+        width: 90%;
+        font-size: 18px;
+    }
+
+    /* Image */
+    .image-box img {
+        width: 180px;
+    }
+}
+
+/* Extra small mobiles */
+@media (max-width: 480px) {
+
+    .header h1 {
+        font-size: 20px;
+    }
+
+    .buttons button {
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    .image-box img {
+        width: 150px;
+    }
+}

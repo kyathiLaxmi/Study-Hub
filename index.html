@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login Signup Demo</title>
+<link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- SIGN IN -->
+  <div class="form" id="signinForm">
+    <h2>SIGN IN</h2>
+    <input type="email" id="loginEmail" placeholder="email">
+    <input type="password" id="loginPass" placeholder="password">
+    <button onclick="login()">SIGN IN</button>
+  </div>
+
+  <!-- SIGN UP -->
+  <div class="form" id="signupForm">
+    <h2>SIGN UP</h2>
+    <input type="text" id="su_name" placeholder="name">
+    <input type="email" id="su_email" placeholder="email">
+    <input type="password" id="su_pass" placeholder="password">
+    <button onclick="register()">SIGN UP</button>
+  </div>
+
+  <!-- BLUE PANEL -->
+  <div class="panel">
+    <h1 id="title">Hello, Welcome!</h1>
+    <p id="text">Don't have an account?</p>
+    <button onclick="toggle()">SIGN UP</button>
+  </div>
+
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fde6d2;
+}
+
+.header {
+  text-align: center;
+  padding: 20px;
+  font-size: 24px;
+  background: #f7caa5;
+  cursor: pointer;
+}
+
+.container {
+  padding: 20px;
+}
+
+.card {
+  width: 140px;
+  background: linear-gradient(#ffd9b3, #ffb673);
+  text-align: center;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.icon {
+  width: 60px;
+  height: 60px;
+  background: white;
+  border-radius: 50%;
+  line-height: 60px;
+  font-size: 28px;
+  margin: auto;
+  font-weight: bold;
+}
+
+.words-area {
+  margin-top: 30px;
+}
+
+.word {
+  background: #fff6ee;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}

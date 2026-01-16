@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+
+  <!-- SAME CSS FILE (NO DESIGN CHANGE) -->
+  <link rel="stylesheet" href="task.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar" onclick="goHome()">
+    <h1>⬅ DASHBOARD</h1>
+  </div>
+
+  <!-- TASK SCHEDULER TITLE -->
+  <div class="task-box">
+    <h2>TASK SCHEDULER</h2>
+  </div>
+
+  <!-- PLANNER AREA (INSIDE SAME TEMPLATE) -->
+  <div class="planner-container">
+
+    <!-- DATE -->
+    <div class="calendar-box">
+      <h3>Select Date</h3>
+      <input type="date" id="taskDate">
+    </div>
+
+    <!-- TASK INPUT -->
+    <div class="task-input">
+      <h3>Task</h3>
+      <input type="text" id="taskText" placeholder="Enter task and press outside to save">
+    </div>
+
+    <!-- NOTEPAD -->
+    <div class="notepad">
+      <h3>Notepad</h3>
+      <textarea id="noteText" placeholder="Write note and press outside to save"></textarea>
+    </div>
+
+    <!-- DISPLAY SAVED DATA -->
+    <div class="display">
+      <h3>Saved Tasks</h3>
+      <div id="savedTask">No tasks saved</div>
+
+      <h3>Saved Notes</h3>
+      <div id="savedNote">No notes saved</div>
+    </div>
+
+  </div>
+
+  <!-- SAME JS FILE -->
+  <script src="task.js"></script>
+
+</body>
+</html>
